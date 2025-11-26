@@ -23,7 +23,7 @@ void cadastrarContato() {
     printf("Telefone: ");
     fgets(c.telefone, sizeof(c.telefone), stdin);
 
-    // Remove quebra de linha
+
     c.nome[strcspn(c.nome, "\n")] = '\0';
     c.telefone[strcspn(c.telefone, "\n")] = '\0';
 
@@ -60,7 +60,7 @@ int main() {
         printf("0 - Sair\n");
         printf("Escolha: ");
         scanf("%d", &opc);
-        getchar(); // limpar buffer
+        getchar();
 
         switch(opc) {
             case 1: cadastrarContato(); break;
